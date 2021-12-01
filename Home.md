@@ -2,7 +2,7 @@
 
 Discord clone!
 
-# [Features List](https://github.com/nummyrice/discord-clone/wiki)
+# [Features List](https://github.com/nummyrice/discord-clone/wiki/Features-List)
 
 A list of the minimum viable product features for Barista
 
