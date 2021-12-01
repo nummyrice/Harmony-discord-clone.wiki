@@ -48,7 +48,17 @@
 
 * `owner_id` references `Users` table
 
+### Channels
 
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | integer   | not null, pk |
+| name        | varchar   | not null     |
+| owner_id    | integer   | not null, fk |
+| created_at  | timestamp | not null     |
+| updated_at  | timestamp | not null     |
+
+* `owner_id` references `Users` table
 
 
 ### Messages
