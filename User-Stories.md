@@ -129,3 +129,14 @@ Acceptance Criteria
 - [ ] at the bottom of the modal "update" and "cancel" buttons will be displayed
 - [ ] the user can choose to submit their edited message which closes the modal and refreshes the channel page
 - [ ] or the user can cancel and have the modal dissapear
+
+# Direct Messaging
+### Create a DM
+User Story
+As a signed in user I want to "private" message one or more users so that I can more "directly" communicate with them
+
+Acceptance Criteria
+- [ ] in the top left corner there will be a DIRECT MESSAGE symbol
+- [ ] a user who clicks on this will be brought to a list of all the user they have DMs with
+-[ ] here they can choose to create a new DM by pressing a "new DM" button
+- [ ] when clicked, a modal will appear that allows a user to search for a username
