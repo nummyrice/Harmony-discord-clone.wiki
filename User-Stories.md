@@ -1,6 +1,5 @@
 # Users
 
-
 ### Sign Up Functionality
 User Story
 as a user, I want to create an account (```/signup```) so I can use the service
@@ -34,6 +33,7 @@ Acceptance Criteria
 - [ ] when selecting your profile image, you will be brought to your profile page. A logout link button will be displayed
 - [ ] after clicking the Logout button, the user will be signed out of the session and redirected to the splash page.
 
+# Server
 ### Create Server
 User Story
 As a signed in user I want to create and own a server so that I can communicate with those I invite.
@@ -76,7 +76,7 @@ Acceptance Criteria
 - [ ] if a signed in user makes a get request to the url for a server, they will be automatically added to the server's user list
 - [ ] the user can then back out of the modal via a x or cancel button
 
-
+# Channel
 ### Create Channel
 User Story
 As a server owner I want to create channels within my server so that live chat can be organized
@@ -108,6 +108,24 @@ Acceptance Criteria
 - [ ] when the cog is selected a modal will appear displaying the title and an "edit" or "delete" button
 - [ ] the user can select delete to be prompted to confirm their decision to delete the channel and all of its messages
 
-
 # Messages/Live Chat
-* as a ```signed in user``` I want to ```add messages to channels``` to allow 
+### Add a Message
+User Story
+As a signed in user I want to add messages to channels to communicate with other users
+
+Acceptance Criteria
+- [ ] when selecting any channel for a server you have joined (including your own), a input will be displayed at the bottom of the page
+- [ ] the user can then submit their message
+- [ ] the current channel will then be refreshed and any recent messages (including their own) will be displayed
+
+### Edit a Message
+User Story
+As a signed in user I want to edit my message in case I made a mistake
+
+Acceptance Criteria
+- [ ] when a user hovers their mouse of one of their own messages, a button to edit will be displayed
+- [ ] if the user selects the edit button, a modal will surface displaying the message which they selected in an input field
+- [ ] the user can then edit or delete characters from their message
+- [ ] at the bottom of the modal "update" and "cancel" buttons will be displayed
+- [ ] the user can choose to submit their edited message which closes the modal and refreshes the channel page
+- [ ] or the user can cancel and have the modal dissapear
