@@ -10,6 +10,6 @@ A list of the minimum viable product features for Barista
 
 Schema of the PostgresQL database
 
-# [User Stories](https://github.com/nummyrice/discord-clone/wiki)
+# [User Stories](https://github.com/nummyrice/Harmony-discord-clone/wiki/User-Stories)
 
 User Stories for this project
