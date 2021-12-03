@@ -137,7 +137,7 @@ As a signed in user I want to delete my message in case it was a mistake or deci
 Acceptance Criteria
 - [ ] if a user hovers over their posted message, along with an edit button, a delete button will appear
 - [ ] when pressed, a modal to confirm they would like to delete their message will appear
-- [ ] the message will be deleted from the database and the channel will refresh (the modal will also close) (```/servers/serverI
+- [ ] the message will be deleted from the database and the channel will refresh (the modal will also close) (```/servers/serverId/channelId```)
 
 
 # Direct Messaging
@@ -148,5 +148,26 @@ As a signed in user I want to "private" message one or more users so that I can 
 Acceptance Criteria
 - [ ] in the top left corner there will be a DIRECT MESSAGE symbol
 - [ ] a user who clicks on this will be brought to a list of all the user they have DMs with
--[ ] here they can choose to create a new DM by pressing a "new DM" button
+-[ ] here they can choose to create a new DM by pressing a "new DM" button (```servers/serverId```)
 - [ ] when clicked, a modal will appear that allows a user to search for a username
+
+### Edit a Message
+User Story
+As a signed in user I want to edit my message in case I made a mistake
+
+Acceptance Criteria
+- [ ] when a user hovers their mouse over one of their own messages, a button to edit will be displayed
+- [ ] if the user selects the edit button, a modal will surface displaying the message which they selected in an input field
+- [ ] the user can then edit or delete characters from their message
+- [ ] at the bottom of the modal "update" and "cancel" buttons will be displayed(```/servers/serverId```)
+- [ ] the user can choose to submit their edited message which closes the modal and refreshes the PM server channel
+- [ ] or the user can cancel and have the modal disappear
+
+### Delete a Message
+User Story
+As a signed in user I want to delete my message in case it was a mistake or decide I don't want it displayed any more
+
+Acceptance Criteria
+- [ ] if a user hovers over their posted message, along with an edit button, a delete button will appear
+- [ ] when pressed, a modal to confirm they would like to delete their message will appear
+- [ ] the message will be deleted from the database and the PM server channel will refresh (the modal will also close) (```/servers/serverId```)
