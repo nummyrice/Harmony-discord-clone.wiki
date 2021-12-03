@@ -6,7 +6,7 @@ Discord clone!
 
 A list of the minimum viable product features for Barista
 
-# [Database Schema](https://github.com/nummyrice/discord-clone/wiki)
+# [Database Schema](https://github.com/nummyrice/Harmony-discord-clone/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
