@@ -11,7 +11,7 @@ Acceptance Criteria
 - [ ] The user is redirected to a blank page with a menu of subscribed/created servers on the left (/${user}/main).
 - [ ] The user can visually identify they’ve been logged in/signed up by having their username displayed at the bottom of the channel list to the left
 
-### LoginFunctionality
+### Login Functionality
 User Story
 As a user with an account I want to login (```/login```)to my account to utilize the service
 
