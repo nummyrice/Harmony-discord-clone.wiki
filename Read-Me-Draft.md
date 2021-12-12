@@ -52,4 +52,15 @@
 
 ## Using the App
 
-1. 
+* From the landing page you can create an account or simply use our "Demo User" feature to login instantly
+
+* Once logged in you can create a new Server using the plus button to the left
+
+* With your own server created, you can now add channels using the second column from the left
+
+* To invite other logged in users to your server, use the options...
+
+* Select a channel to begin messaging.
+
+* Private me... WORK IN PROGRESS
+
