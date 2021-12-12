@@ -1,7 +1,9 @@
 # Welcome to the Discord-Clone wiki!
 
 Discord clone!
-## [Click here to checkout Harmon-io on heroku](https://harmony-io.herokuapp.com/login)
+# [Vist Harmony.io](https://harmony-io.herokuapp.com/login)
+
+Click above to checkout Harmon-io on heroku
 
 # [Features List](https://github.com/nummyrice/discord-clone/wiki/Features-List)
 
