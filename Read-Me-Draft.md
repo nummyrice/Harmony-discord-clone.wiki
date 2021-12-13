@@ -81,5 +81,5 @@
 
 * SocketIO
 
-*BOTO3/Core AWS upload
+* BOTO3/Core AWS upload
 
