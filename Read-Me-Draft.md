@@ -62,24 +62,24 @@
 
 * Select a channel to begin messaging.
 
-##Tech Stack 
+## Tech Stack 
 
 
-*Javascript
+* Javascript
 
-*React JS
+* React JS
 
-*Redux
+* Redux
 
-*Python
+* Python
 
-*SQL Alchemy
+* SQL Alchemy
 
-*Alembic
+* Alembic
 
-*Faker API
+* Faker API
 
-*SocketIO
+* SocketIO
 
-*BOTO3 AWS upload
+*BOTO3/Core AWS upload
 
