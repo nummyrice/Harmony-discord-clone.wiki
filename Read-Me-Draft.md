@@ -62,5 +62,24 @@
 
 * Select a channel to begin messaging.
 
-* Private me... WORK IN PROGRESS
+##Tech Stack 
+
+
+*Javascript
+
+*React JS
+
+*Redux
+
+*Python
+
+*SQL Alchemy
+
+*Alembic
+
+*Faker API
+
+*SocketIO
+
+*BOTO3 AWS upload
 
