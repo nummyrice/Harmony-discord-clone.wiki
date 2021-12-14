@@ -7,7 +7,7 @@ Click above to checkout Harmon-io on heroku
 
 # [Features List](https://github.com/nummyrice/discord-clone/wiki/Features-List)
 
-A list of the minimum viable product features for Barista
+A list of the minimum viable product features for Harmony
 
 # [Database Schema](https://github.com/nummyrice/Harmony-discord-clone/wiki/Database-Schema)
 
